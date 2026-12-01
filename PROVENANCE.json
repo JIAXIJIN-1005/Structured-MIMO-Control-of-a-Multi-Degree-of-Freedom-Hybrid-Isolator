@@ -1,0 +1,78 @@
+{
+  "core/preload3dof_default_parameters.m": {
+    "source": "matlab_preload_3dof/preload3dof_default_parameters.m",
+    "sha256": "b56f51cb0bfef084733ba5f1360b38e8e2192f7d11b021fa6e43108547e05a23"
+  },
+  "core/preload3dof_analyze.m": {
+    "source": "matlab_preload_3dof/preload3dof_analyze.m",
+    "sha256": "b0e28fde0c55cc99680cf697ab1c00e1a07e5f33c70e5dea98dcecc3b7ca2259"
+  },
+  "core/preload3dof_section4_control.m": {
+    "source": "matlab_preload_3dof/preload3dof_section4_control.m",
+    "sha256": "c7fad291d132f0e986323446d03cd0bf6546a81ec705bd2d28077c1bb38f5db3"
+  },
+  "core/run_virtual_metal_rubber_calibration.m": {
+    "source": "matlab_preload_3dof/run_virtual_metal_rubber_calibration.m",
+    "sha256": "e9b5d9e47939fea299a6ad1f107cf961aecbd45b95f2c992623fa946b1fe3621"
+  },
+  "core/plot_preload_stiffness_damping_atlas.m": {
+    "source": "matlab_preload_3dof/plot_preload_stiffness_damping_atlas.m",
+    "sha256": "60759618168e3da3eb21efb581655ca38a7b7056b644b04f7c079f3f194bd28a"
+  },
+  "core/mssp_exportgraphics.m": {
+    "source": "matlab_preload_3dof/mssp_exportgraphics.m",
+    "change": "Only the export destination is made portable."
+  },
+  "benchmark/run_hinf_comparison.m": {
+    "source": "output/Hinf_Comparison_20261126/run_hinf_comparison.m",
+    "change": "Only the input/output destination is changed to package results/."
+  },
+  "benchmark/plot_hinf_comparison.m": {
+    "source": "output/Hinf_Comparison_20261126/plot_hinf_comparison.m",
+    "change": "Only the input/output destination is changed to package results/."
+  },
+  "core/run_matched_model_omission_study.m": {
+    "source": "matlab_preload_3dof/run_matched_model_omission_study.m",
+    "change": "Only input/output paths are relative to this package."
+  },
+  "expected/preload_3dof_results.mat": {
+    "source": "matlab_preload_3dof/results/preload_3dof_results.mat",
+    "sha256": "a5191ed844d1224a397f529fdb1245fbb36281b46982262371f1e340bbe75ab2"
+  },
+  "expected/section4_control_results.mat": {
+    "source": "matlab_preload_3dof/results/section4_control_results.mat",
+    "sha256": "97f2a4808b2dd149dc17608c6fa7f6d9f5bc89712f7fbcaac919fe3671dcdebb"
+  },
+  "expected/virtual_metal_rubber_parameter_recovery.csv": {
+    "source": "matlab_preload_3dof/results/virtual_metal_rubber_parameter_recovery.csv",
+    "sha256": "d3545dbffebc4fd44f991c758979ae8d639daa78254b5e44fd7338e070889177"
+  },
+  "expected/section4_best_fir_coefficients.csv": {
+    "source": "matlab_preload_3dof/results/section4_best_fir_coefficients.csv",
+    "sha256": "e70c63e53cff3d306d9e18b9db406c8f00693e09ad3e94bd4b95da00870d82a1"
+  },
+  "expected/section4_structure_regularization.csv": {
+    "source": "matlab_preload_3dof/results/section4_structure_regularization.csv",
+    "sha256": "c26d9990ba642fa22e75bce0e0334258ffdd1e360330a9231ca62753159a2658"
+  },
+  "expected/reference_inputs.mat": {
+    "source": "output/Hinf_Comparison_20261126/reference_inputs.mat",
+    "sha256": "43e6fc82d79526b65e9bd6efcc3ff3582a6d513552d48f246e40cfd110e1e099"
+  },
+  "expected/comparison_results.mat": {
+    "source": "output/Hinf_Comparison_20261126/comparison_results.mat",
+    "sha256": "a7bf32a1411821ba894fa7bd2eaba7e6466c3bd3c03f86e4d92c43a0f2393cb9"
+  },
+  "expected/method_comparison.csv": {
+    "source": "output/Hinf_Comparison_20261126/method_comparison.csv",
+    "sha256": "bcb08f506e1fddfc16c93c8c575d5c5e084e7aba94e656e309134d8a663273bc"
+  },
+  "expected/facts.json": {
+    "source": "output/Hinf_Comparison_20261126/facts.json",
+    "sha256": "6aafd4e63f19877e4991c1d305b75ac6b55f350c595f5c55f55aa2c49b6ee960"
+  },
+  "expected/matched_model_omission_study.csv": {
+    "source": "output/model_innovation_evidence/matched_model_omission_study.csv",
+    "sha256": "8f4d507e8e33668a89e229aadb9542619b91ae2cac5f3003005d85e242066725"
+  }
+}

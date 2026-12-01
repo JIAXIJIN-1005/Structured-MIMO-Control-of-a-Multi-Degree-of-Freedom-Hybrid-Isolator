@@ -1,0 +1,74 @@
+{
+  "mode": "all",
+  "matlab": "26.1.0.3276743 (R2026a) Update 3",
+  "timestamp": "2026-12-01 09:32:54",
+  "calibration_max_abs_difference": 0,
+  "fir_max_abs_difference": 0,
+  "benchmark_max_abs_difference": 0,
+  "selected_preload_N": 620,
+  "nominal_summary": [
+    {
+      "Method": "Passive",
+      "FrequencyCost": 0.01741615577375261,
+      "FrequencyAttenuation_dB": 0,
+      "TimeWeightedRMS": 0.086023494440538875,
+      "TimeAttenuation_dB": 0,
+      "PeakVoltage_V": 0,
+      "RobustMedianCost": 0.017542481078708268,
+      "RobustWorstCost": 0.022099421099405176,
+      "RobustStableFraction": 1,
+      "SpectralRadius": 0.9941466977072112
+    },
+    {
+      "Method": "Decentralized LQR",
+      "FrequencyCost": 0.014630392452546744,
+      "FrequencyAttenuation_dB": 0.76158992805653436,
+      "TimeWeightedRMS": 0.0828007214709787,
+      "TimeAttenuation_dB": 0.33165918999442834,
+      "PeakVoltage_V": 11.811798550453668,
+      "RobustMedianCost": 0.014900157497000152,
+      "RobustWorstCost": 0.018642738652049559,
+      "RobustStableFraction": 1,
+      "SpectralRadius": 0.99382251080328388
+    },
+    {
+      "Method": "Full MIMO LQR",
+      "FrequencyCost": 0.0043325087506147107,
+      "FrequencyAttenuation_dB": 6.4631824843955785,
+      "TimeWeightedRMS": 0.034418981565208187,
+      "TimeAttenuation_dB": 7.9563812952152579,
+      "PeakVoltage_V": 56.067379003926227,
+      "RobustMedianCost": 0.004419538643747313,
+      "RobustWorstCost": 0.0057090161496954027,
+      "RobustStableFraction": 1,
+      "SpectralRadius": 0.97814893680656767
+    },
+    {
+      "Method": "H-infinity feedback",
+      "FrequencyCost": 0.0028807581930007089,
+      "FrequencyAttenuation_dB": 11.378714416529029,
+      "TimeWeightedRMS": 0.021086181083776155,
+      "TimeAttenuation_dB": 12.212382972556735,
+      "PeakVoltage_V": 60.000000000000014,
+      "RobustMedianCost": 0.0029133512212289664,
+      "RobustWorstCost": 0.0036478807316087918,
+      "RobustStableFraction": 1,
+      "SpectralRadius": 0.97055904275289429
+    },
+    {
+      "Method": "Structured FIR",
+      "FrequencyCost": 0.0018137219926035245,
+      "FrequencyAttenuation_dB": 14.96461254781061,
+      "TimeWeightedRMS": 0.014483096293864267,
+      "TimeAttenuation_dB": 15.475113245418711,
+      "PeakVoltage_V": 60.000000000000021,
+      "RobustMedianCost": 0.0018374771906900886,
+      "RobustWorstCost": 0.0024641378109932274,
+      "RobustStableFraction": 1,
+      "SpectralRadius": 0.97814893680656767
+    }
+  ],
+  "robust_sample_count": 36,
+  "worst_cost_reduction_percent": 32.450154150009972,
+  "passed": true
+}
